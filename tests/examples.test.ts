@@ -58,7 +58,7 @@ describe('follow-up turns', () => {
     agent.every = (_ms, tick) => void ticks.push(tick);
     await example.start(agent);
     const components = (session.turns[0].messages[0] as any).createSurface.components;
-    const catalogOf = (id: string) => components.find((c: any) => c.component === id).catalogId;
+    const catalogOf = (id: string) => components.find((c: any) => c.component === id)['@catalogId'];
     expect(catalogOf('Gauge')).toContain('greenhouse');
     expect(catalogOf('Card')).toContain('a2ui.org');
     await act('open_vents', 'tunnel');

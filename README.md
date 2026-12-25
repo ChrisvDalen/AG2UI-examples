@@ -59,11 +59,6 @@ examples Express comes out 55 to 70 percent shorter. The Express prompt contract
 
 ## Versions
 
-Built against `@a2ui/agent` 0.1.0 and `@a2ui/web_core` / `@a2ui/lit` 0.15.0. Two things to know
-about those releases:
-
-- The Express grammar in `@a2ui/agent` 0.1.0 has no `@index()` call of its own. Inside
-  `formatString` it works: `formatString("${@index(offset:1)}")`.
-- `@a2ui/angular` 0.14.0 renders 0.8 and 0.9 only, which is why this uses the Lit renderer.
-  `@a2ui/markdown-it` still pins `@a2ui/web_core` 0.14, so Markdown is rendered by
-  `src/markdown.ts` instead.
+Built against `@a2ui/agent` 0.4.1, `@a2ui/web_core` 0.19.1 and `@a2ui/lit` 0.17.3. `zod` stays on
+3.x because those releases build their schemas with it, and the custom catalog has to use the same
+major.

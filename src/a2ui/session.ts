@@ -100,7 +100,7 @@ export function estimateTokens(text: string): number {
  * Serializes messages the way a model writing JSON by hand could at best.
  *
  * With two catalogs active the Express compiler tags every component with its
- * `catalogId`. Hand-written JSON would name the basic catalog once, as the
+ * `@catalogId`. Hand-written JSON would name the basic catalog once, as the
  * surface default, and tag only the components from the other catalog. Token
  * comparisons use this leaner form, so the repeated ID does not count against
  * JSON.
@@ -112,7 +112,7 @@ export function leanJson(messages: WireMessage[]): string {
     if (!body?.components) continue;
     if (message.createSurface) body.catalogId ??= basicCatalog.id;
     for (const component of body.components) {
-      if (component.catalogId === basicCatalog.id) delete component.catalogId;
+      if (component['@catalogId'] === basicCatalog.id) delete component['@catalogId'];
     }
   }
   return JSON.stringify(lean);
