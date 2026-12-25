@@ -79,7 +79,11 @@ class GaugeElement extends A2uiLitElement<typeof GaugeApi> {
       stroke: var(--gh-warn, #d9480f);
     }
     .reading {
-      font: 600 20px/1 var(--a2ui-font-family, system-ui);
+      /* Longhands: web_core drops the font shorthand with a var() when it scopes these styles. */
+      font-family: var(--a2ui-font-family, system-ui);
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1;
       fill: var(--a2ui-color-on-surface, #1b1f23);
       font-variant-numeric: tabular-nums;
     }

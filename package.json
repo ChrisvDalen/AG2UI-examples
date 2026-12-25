@@ -13,18 +13,18 @@
   },
   "devDependencies": {
     "@types/markdown-it": "^14.2.0",
-    "typescript": "~6.0.3",
-    "vite": "^8.4.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@a2ui/agent": "^0.4.0",
-    "@a2ui/lit": "^0.17.1",
-    "@a2ui/web_core": "^0.18.0",
+    "@a2ui/agent": "^0.4.1",
+    "@a2ui/lit": "^0.17.3",
+    "@a2ui/web_core": "^0.19.1",
     "@lit/context": "^1.1.6",
     "dompurify": "^3.5.2",
     "lit": "^3.3.3",
-    "markdown-it": "^15.2.0",
+    "markdown-it": "^15.2.1",
     "material-icons": "^1.13.14",
     "zod": "^3.25.76"
   }
